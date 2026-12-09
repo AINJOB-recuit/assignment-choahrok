@@ -2,9 +2,10 @@ spring:
   application:
     name: approval
   datasource:
-    url: jdbc:postgresql://localhost:5434/approval
-    username: approval
-    password: approval
+    # 환경 변수가 없으면 compose.yaml 의 로컬 DB 로 접속
+    url: ${DB_URL:jdbc:postgresql://localhost:5434/approval}
+    username: ${DB_USERNAME:approval}
+    password: ${DB_PASSWORD:approval}
   sql:
     init:
       mode: always
