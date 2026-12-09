@@ -5,6 +5,9 @@ spring:
     url: jdbc:postgresql://localhost:5434/approval
     username: approval
     password: approval
+  sql:
+    init:
+      mode: always
   jpa:
     open-in-view: false
     hibernate:
